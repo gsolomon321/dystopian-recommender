@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dystopian Recommender</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --surface-color: #1e1e1e;
+            --primary-color: #bb86fc;
+            --secondary-color: #03dac6;
+            --text-color: #e0e0e0;
+            --error-color: #cf6679;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: var(--surface-color);
+            width: 100%;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            margin: 0;
+            color: var(--primary-color);
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        main {
+            width: 90%;
+            max-width: 800px;
+            margin-top: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        section {
+            background-color: var(--surface-color);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            color: var(--secondary-color);
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .search-box {
+            display: flex;
+            gap: 10px;
+        }
+
+        input[type="text"] {
+            flex-grow: 1;
+            padding: 10px;
+            border-radius: 4px;
+            border: 1px solid #333;
+            background-color: #2c2c2c;
+            color: var(--text-color);
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: #000;
+        }
+
+        .btn-primary:hover {
+            background-color: #9965f4;
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary-color);
+            color: #000;
+        }
+
+        .btn-danger {
+            background-color: var(--error-color);
+            color: #000;
+        }
+
+        .card-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .card {
+            background-color: #2c2c2c;
+            padding: 15px;
+            border-radius: 4px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            animation: fadeIn 0.3s ease-in;
+        }
+
+        .card-content {
+            flex-grow: 1;
+        }
+
+        .card-title {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .card-author {
+            color: #aaa;
+            font-size: 0.9em;
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .edit-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+        }
+        
+        .edit-form input {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>DYSTOPIAN RECOMMENDER</h1>
+</header>
+
+<main>
+    <!-- Search Section -->
+    <section>
+        <h2>Find Recommendations</h2>
+        <div class="search-box">
+            <input type="text" id="movieInput" placeholder="Enter a dystopian movie title (e.g., The Hunger Games)...">
+            <button class="btn-primary" onclick="getRecommendations()">Search</button>
+        </div>
+        <div id="resultsArea" style="margin-top: 20px;">
+            <ul id="resultsList" class="card-list"></ul>
+        </div>
+    </section>
+
+    <!-- Saved Recommendations Section -->
+    <section>
+        <h2>My Saved Collection</h2>
+        <ul id="savedList" class="card-list">
+            <!-- Saved items will appear here -->
+        </ul>
+    </section>
+</main>
+
+<script>
+    const API_BASE = '/api';
+
+    async function getRecommendations() {
+        const movie = document.getElementById('movieInput').value;
+        if (!movie) return;
+
+        const list = document.getElementById('resultsList');
+        list.innerHTML = '<p>Searching...</p>';
+
+        try {
+            const response = await fetch(`/recommend?title=${encodeURIComponent(movie)}&n=3`);
+            const data = await response.json();
+
+            list.innerHTML = '';
+            if (response.ok) {
+                data.recommendations.forEach(book => {
+                    const li = document.createElement('li');
+                    li.className = 'card';
+                    li.innerHTML = `
+                        <div class="card-content">
+                            <div class="card-title">${book.title}</div>
+                            <div class="card-author">by ${book.author}</div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-secondary" onclick="saveRecommendation('${book.title.replace(/'/g, "\\'")}', '${book.author.replace(/'/g, "\\'")}')">Save</button>
+                        </div>
+                    `;
+                    list.appendChild(li);
+                });
+            } else {
+                list.innerHTML = `<p style="color: var(--error-color)">${data.error || 'Not found'}</p>`;
+            }
+        } catch (e) {
+            list.innerHTML = '<p style="color: var(--error-color)">Error fetching recommendations.</p>';
+        }
+    }
+
+    async function loadSaved() {
+        const response = await fetch(`${API_BASE}/saved`);
+        const saved = await response.json();
+        renderSavedList(saved);
+    }
+
+    function renderSavedList(savedItems) {
+        const list = document.getElementById('savedList');
+        list.innerHTML = '';
+        savedItems.forEach((item, index) => {
+            const li = document.createElement('li');
+            li.className = 'card';
+            li.dataset.id = index; // Using index as ID for simplicity in this prototype
+            
+            // View Mode
+            const viewDiv = document.createElement('div');
+            viewDiv.className = 'card-content';
+            viewDiv.innerHTML = `
+                <div class="card-title">${item.title}</div>
+                <div class="card-author">by ${item.author}</div>
+            `;
+
+            const actionsDiv = document.createElement('div');
+            actionsDiv.className = 'card-actions';
+            actionsDiv.innerHTML = `
+                <button class="btn-secondary" onclick="toggleEdit(${index})">Edit</button>
+                <button class="btn-danger" onclick="deleteRecommendation(${index})">Delete</button>
+            `;
+
+            // Edit Mode (Hidden by default)
+            const editForm = document.createElement('div');
+            editForm.className = 'edit-form hidden';
+            editForm.innerHTML = `
+                <input type="text" value="${item.title}" id="edit-title-${index}">
+                <input type="text" value="${item.author}" id="edit-author-${index}">
+                <div class="card-actions">
+                    <button class="btn-primary" onclick="saveEdit(${index})">Save</button>
+                    <button class="btn-secondary" onclick="toggleEdit(${index})">Cancel</button>
+                </div>
+            `;
+
+            li.appendChild(viewDiv);
+            li.appendChild(actionsDiv);
+            li.appendChild(editForm);
+            list.appendChild(li);
+        });
+    }
+
+    async function saveRecommendation(title, author) {
+        await fetch(`${API_BASE}/saved`, {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({ title, author })
+        });
+        loadSaved();
+    }
+
+    async function deleteRecommendation(index) {
+        if(!confirm('Are you sure?')) return;
+        await fetch(`${API_BASE}/saved/${index}`, { method: 'DELETE' });
+        loadSaved();
+    }
+
+    function toggleEdit(index) {
+        const li = document.querySelector(`li[data-id="${index}"]`);
+        const viewDiv = li.querySelector('.card-content');
+        const actionsDiv = li.querySelector('.card-actions'); // The main actions
+        const editForm = li.querySelector('.edit-form');
+
+        if (editForm.classList.contains('hidden')) {
+            editForm.classList.remove('hidden');
+            viewDiv.classList.add('hidden');
+            actionsDiv.classList.add('hidden');
+        } else {
+            editForm.classList.add('hidden');
+            viewDiv.classList.remove('hidden');
+            actionsDiv.classList.remove('hidden');
+        }
+    }
+
+    async function saveEdit(index) {
+        const title = document.getElementById(`edit-title-${index}`).value;
+        const author = document.getElementById(`edit-author-${index}`).value;
+
+        await fetch(`${API_BASE}/saved/${index}`, {
+            method: 'PUT',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({ title, author })
+        });
+        loadSaved();
+    }
+
+    // Initial load
+    loadSaved();
+</script>
+
+</body>
+</html>

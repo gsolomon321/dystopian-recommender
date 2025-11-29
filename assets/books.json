@@ -1,0 +1,101 @@
+[
+  {
+    "title": "The Hunger Games",
+    "author": "Suzanne Collins",
+    "year": 2008,
+    "genre": "dystopian",
+    "Goodreads rating": 4.35,
+    "# of installments in series": 3,
+    "summary": "The Hunger Games is a series set in a dystopian nation, Panem, where the Capitol forces each district to send children to fight to the death in the televised 'Hunger Games'. Katniss Everdeen, the main protagonist, volunteers to take her younger sister's place in the Games, and must fight to survive."
+  },
+  {
+    "title": "Divergent",
+    "author": "Veronica Roth",
+    "year": 2011,
+    "genre": "dystopian",
+    "Goodreads rating": 4.13,
+    "# of installments in series": 3,
+    "summary": "Protagonist, Tris Prior, lives in a world in which society is divided into five factions. As each person enters adulthood, he or she must choose a faction and commit to it for life. Tris discovers during initiation that she is a Divergent (which is an identity that is frowned upon) and will never be able to fit into just one faction. Tris later uncovers a war brewing and has to find a way to save her country without revealing her Divergence."
+  },
+  {
+    "title": "The Giver",
+    "author": "Lois Lowry",
+    "year": 1993,
+    "genre": "dystopian",
+    "Goodreads rating": 4.12,
+    "# of installments in series": 4,
+    "summary": "The Giver follows Jonas, a 12-year-old boy who lives in a world that has eliminated pain, war, and suffering by sacrificing memory, color, and emotion through a process called “Sameness.” During his ceremony of Twelve, Jonas is selected as the Receiver of Memory, the sole individual who holds all the community’s suppressed memories. The Giver, the previous Receiver of Memory, and Jonas plan for Jonas to escape to “Elsewhere,” which would release the memories back to the community."
+  },
+  {
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "year": 1945,
+    "genre": "dystopian",
+    "Goodreads rating": 4.01,
+    "# of installments in series": 1,
+    "summary": "Supposed to mirror the Russian Revolution, this novel tells the story of farm animals that revolt against the farmer. Following the revolution, the pigs take power over the other animals and the farm begins to fall apart. The pigs grow stronger in power while the other animals suffer and work for them."
+  },
+  {
+    "title": "Uglies",
+    "author": "Scott Westerfeld",
+    "year": 2005,
+    "genre": "dystopian",
+    "Goodreads rating": 3.84,
+    "# of installments in series": 4,
+    "summary": "Set in a futuristic society, Uglies explores a world where everyone undergoes cosmetic surgery at age 16 to meet beauty standards. The main protagonist, Tally Youngblood, had a friend run away to a hidden community called “The Smoke,” forcing her into an ultimatum by the government – find and turn in her friend or remain “Ugly.”"
+  },
+  {
+    "title": "Matched",
+    "author": "Ally Condie",
+    "year": 2010,
+    "genre": "dystopian",
+    "Goodreads rating": 3.62,
+    "# of installments in series": 3,
+    "summary": "Protagonist Cassia Reyes lives in a world where the government controls every aspect of life, including who people love. At her Match Banquet, Cassia is paired with her best friend, Xavier. However, there was a glitch on her microcard – briefly showing the face of Ky Markham. As Cassia develops feelings for Ky, she begins to question the Society’s control, leading her to challenge their system through acts of rebellion and resistance."
+  },
+  {
+    "title": "Legend",
+    "author": "Marie Lu",
+    "year": 2011,
+    "genre": "dystopian",
+    "Goodreads rating": 4.15,
+    "# of installments in series": 4,
+    "summary": "In a post-apocalyptic world, Legend follows two teenagers – June, a military prodigy from the elite, and Day, the country’s most wanted criminal from the slums. Their paths collide when June’s brother is murdered and Day becomes the prime suspect. June hunts Day, but in the process, discovers the Republic’s dark secrets."
+  },
+  {
+    "title": "The Selection",
+    "author": "Kiera Cass",
+    "year": 2012,
+    "genre": "dystopian",
+    "Goodreads rating": 4.07,
+    "# of installments in series": 5,
+    "summary": "The Selection is a series that follows a competition to become the next princess of the kingdom of Illea. The main protagonist, America Singer, is an artist who is chosen to compete for the hand of Prince Maxon. America undergoes inner conflict between her love for her secret boyfriend, Aspen, and her growing feelings for the prince – all while navigating a dangerous rebel uprising."
+  },
+  {
+    "title": "Shatter Me",
+    "author": "Tahereh Mafi",
+    "year": 2011,
+    "genre": "dystopian",
+    "Goodreads rating": 3.84,
+    "# of installments in series": 6,
+    "summary": "Protagonist Juliette Ferrars has a lethal touch and has been locked in an asylum for 264 days. When the authoritarian government decides to use her as a weapon, she escapes with the help of two men: Adam Kent, who she develops feelings for, and Kenji Kishimoto, an undercover agent for a resistance group called Omega Point. Shatter Me follows Juliette as she grapples with her powers, chooses between being a weapon or warrior, and fights freedom amidst a totalitarian regime."
+  },
+  {
+    "title": "Red Rising",
+    "author": "Pierce Brown",
+    "year": 2014,
+    "genre": "dystopian",
+    "Goodreads rating": 4.27,
+    "# of installments in series": 7,
+    "summary": "Red Rising follows Darrow, a low-caste miner on Mars, discovers he and his people are slaves to the ruling Gold caste. To avenge his people and his executed wife, he undergoes a brutal transformation to become a Gold and infiltrates the Institute, a prestigious school for the elite. There, he must navigate a violent, high-stakes game of power and treachery to bring down the oppressive system from within."
+  },
+  {
+    "title": "The Darkest Minds",
+    "author": "Alexandra Bracken",
+    "year": 2012,
+    "genre": "dystopian",
+    "Goodreads rating": 4.15,
+    "# of installments in series": 4,
+    "summary": "The novel follows the main protagonist, Ruby Daly, as she escapes a government “rehabilitation camp” after a mysterious virus killed most children, leaving the survivors with superpowers. Ruby, an Orange (mind-control ability), hides her true power to survive, but is eventually forced to flee when her ability is discovered. On the run, she joins a group of other escaped children to find a rumored safe haven, while evading the government and other threats."
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "title": "Interstellar",
+    "year": "2014",
+    "director": "Christopher Nolan",
+    "genre": "dystopian",
+    "rotten tomatoes popcornmeter": "87%",
+    "plot": "In Earth's future, a global crop blight and second Dust Bowl are slowly rendering the planet uninhabitable. Professor Brand, a brilliant NASA physicist, is working on plans to save mankind by transporting Earth's population to a new home via a wormhole. But first, Brand must send former NASA pilot Cooper and a team of researchers through the wormhole and across the galaxy to find out which of three planets could be mankind's new home."
+  },
+  {
+    "title": "The Maze Runner",
+    "year": "2014",
+    "director": "Wes Ball",
+    "genre": "dystopian",
+    "rotten tomatoes popcornmeter": "68%",
+    "plot": "Thomas, a teenager, arrives in a glade at the center of a giant labyrinth. Like the other youths dumped there before him, he has no memory of his previous life. Thomas quickly becomes part of the group and soon after demonstrates a unique perspective that scores him a promotion to Runner status -- those who patrol the always-changing maze to find an escape route. Together with Teresa, the only female, Thomas tries to convince his cohorts that he knows a way out."
+  },
+{
+    "title": "The Terminator",
+    "year": "1984",
+    "director": "James Cameron",
+    "genre": "dystopian",
+    "rotten tomatoes popcornmeter": "89%",
+    "plot": "Disguised as a human, a cyborg assassin known as a Terminator travels from 2029 to 1984 to kill Sarah Connor. Sent to protect Sarah is Kyle Reese, who divulges the coming of Skynet, an artificial intelligence system that will spark a nuclear holocaust. Sarah is targeted because Skynet knows that her unborn son will lead the fight against them. With the virtually unstoppable Terminator in hot pursuit, she and Kyle attempt to escape."
+  },
+{
+    "title": "The Matrix",
+    "directors": "Lana Wachowski, Lily Wachowski",
+    "genre": "dystopian",
+    "rotten tomatoes popcornmeter": "85%",
+    "plot": "Neo believes that Morpheus, an elusive figure considered to be the most dangerous man alive, can answer his question -- What is the Matrix? Neo is contacted by Trinity, a beautiful stranger who leads him into an underworld where he meets Morpheus. They fight a brutal battle for their lives against a cadre of viciously intelligent secret agents. It is a truth that could cost Neo something more precious than his life."
+  },
+{
+    "title": "Planet of the Apes",
+    "year": "1968",
+    "director": "Franklin J. Schaffner",
+    "genre": "dystopian",
+    "rotten tomatoes popcornmeter": "88%",
+    "plot": "Complex sociological themes run through this science-fiction classic about three astronauts marooned on a futuristic planet where apes rule and humans are slaves. The stunned trio discovers that these highly intellectual simians can both walk upright and talk. They have even established a class system and a political structure. The astronauts suddenly find themselves part of a devalued species, trapped and imprisoned by the apes."
+  },
+{
+    "title": "City of Ember",
+    "year": "2008",
+    "director": "Gil Kenan",
+    "genre": "dystopian",
+    "rotten tomatoes popcornmeter": "46%",
+    "plot": "For generations a massive generator has sustained the needs of the underground city of Ember. But the generator was built to last only 200 years, and as its lights start to flicker and fade, it remains for two youths, Lina Mayfleet and Doon Harrow, to follow a cryptic series of clues that will restore light to the place."
+  },
+{
+    "title": "Oblivion",
+    "year": "2013",
+    "director": "Joseph Kosinski",
+    "genre": "dystopian",
+    "rotten tomatoes popcornmeter": "61%",
+    "plot": "In the year 2077, Jack Harper works as a security repairman on an Earth left empty and devastated after a war with aliens. Jack has two weeks left before his mission ends and he joins his fellow survivors on a faraway colony. However, Jack's concept of reality comes crashing down after he rescues a beautiful stranger from a downed spacecraft. The woman's arrival triggers a chain of events that culminates in Jack's nearly single-handed battle to save mankind."
+  },
+{
+    "title": "The 5th Wave",
+    "year": "2016",
+    "director": "J Blakeson",
+    "genre": "dystopian",
+    "rotten tomatoes popcornmeter": "38%",
+    "plot": "The human race stands on the brink of extinction as a series of alien attacks decimate the planet, causing earthquakes, tsunamis and disease. Separated from her family, Ohio teenager Cassie Sullivan will do whatever it takes to reunite with her brother Sam. Fate leads her to form an alliance with Evan Walker, a mysterious young man who may be her last hope. Forced to trust each other, Cassie and Evan fight for survival during the fifth assault from the invaders."
+  },
+{
+    "title": "Blade Runner",
+    "year": "2017",
+    "director": "Ridley Scott",
+    "genre": "dystopian",
+    "rotten tomatoes popcornmeter": "88%",
+    "plot": "Officer K, a new blade runner for the Los Angeles Police Department, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. His discovery leads him on a quest to find Rick Deckard, a former blade runner who's been missing for 30 years."
+  },
+{
+    "title": "Wall-E",
+    "year": "2008",
+    "director": "Andrew Stanton",
+    "genre": "dystopian",
+    "rotten tomatoes popcornmeter": "90%",
+    "plot": "WALL-E, short for Waste Allocation Load Lifter Earth-class, is the last robot left on Earth. He spends his days tidying up the planet, one piece of garbage at a time. But during 700 years, WALL-E has developed a personality, and he's more than a little lonely. Then he spots EVE, a sleek and shapely probe sent back to Earth on a scanning mission. Smitten WALL-E embarks on an adventure when he follows EVE across the galaxy."
+  }
+]
