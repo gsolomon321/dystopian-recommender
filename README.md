@@ -25,8 +25,7 @@ Data pipeline with **Term Frequency–Inverse Document Frequency (TF-IDF) vector
 
 **No Copyrighted Content Reproduced:** All text is factual information (titles, authors, years, ratings) or brief summaries used from the cited sources.
 
-**License**
-- This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details
+**License:** This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details
 
 **Models/Libraries:**
 - **TF-IDF Vectorizer:** Part of scikit-learn (BSD License)
