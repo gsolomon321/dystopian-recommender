@@ -1,4 +1,4 @@
-## Flask API Case-Study
+# Flask API Case-Study
 ###### **Name:** Gelila Solomon, **Computing ID:** vmv8gp
 
 ### 1. Executive Summary 
@@ -18,12 +18,12 @@ Data pipeline with **Term Frequency–Inverse Document Frequency (TF-IDF) vector
 ![Data/Models/Services](assets/DS2022_Data_Models_Services_Section.png)
 
 **Data Attribution and Acknowledgements:**
-- **Movie plots and metadata:** Information sourced from [Rotten Tomatoes](https://www.rottentomatoes.com/) *public factual information, not copyrighted text*
-- **Book summaries and metadata:** Information sourced from [Goodreads](https://www.goodreads.com/) *public factual information, summaries utilized for educational purposes*
+- **Movie plots and metadata:** Information sourced from [Rotten Tomatoes](https://www.rottentomatoes.com/) (*public factual information, not copyrighted text*)
+- **Book summaries and metadata:** Information sourced from [Goodreads](https://www.goodreads.com/) (*public factual information, summaries utilized for educational purposes*)
 
-- **User Interface Template Licensing & Attribution:** The index.html file and affilated front-end assets are derived from a template developed by Antigravity, a AI-driven software development platform created by Google. The work from this software provided the project's foundational UI structure. The template was adapted solely for academic purposes within this case study. All credit in regards to front-end development belongs to Antigravity.
+**User Interface Template Licensing & Attribution:** The index.html file and affilated front-end assets are derived from a template developed by Antigravity, a AI-driven software development platform created by Google. The work from this software provided the project's foundational UI structure. The template was adapted solely for academic purposes within this case study. All credit in regards to front-end development belongs to Antigravity.
 
-- **No Copyrighted Content Reproduced:** All text is factual information (titles, authors, years, ratings) or brief summaries used from the cited sources.
+**No Copyrighted Content Reproduced:** All text is factual information (titles, authors, years, ratings) or brief summaries used from the cited sources.
 
 **License**
 - This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details
@@ -38,14 +38,14 @@ Data pipeline with **Term Frequency–Inverse Document Frequency (TF-IDF) vector
 **Prerequisites:** Docker Desktop installed and Port 8080 available.
 **Now Let’s Begin!**
 1. Clone the repository → commands are as follows: 
-git clone https://github.com/YOUR-USERNAME/dystopian-recommender.git
-cd dystopian-recommender
+  - `git clone https://github.com/YOUR-USERNAME/dystopian-recommender.git`
+  - `cd dystopian-recommender`
 2. Build the Docker image → command is as follows: 
-docker build -t dystopian-recommender:latest .
+  - `docker build -t dystopian-recommender:latest .`
 3. Run the container → command is as follows:
-docker run --rm -p 8080:8080 dystopian-recommender:latest
+  - `docker run --rm -p 8080:8080 dystopian-recommender:latest`
 4. Open your browser to: http://localhost:8080
-5. To run the program in the terminal, use the following command → python chat.py
+5. To run the program in the terminal, use the following command → `python chat.py`
 
 **Testing Recommendations:**
 **The following movies are available in the database, so try these!**
@@ -62,8 +62,8 @@ Wall-E, The Matrix, Interstellar, Blade Runner, The Terminator, The Maze Runner,
 **Security and Privacy:** This project requires no user authentication, CORS enabled for web access, and no PII collected or stored. 
 
 **Ops Considerations:** 
-- Logging: Visible in ‘docker logs’ → Flask default logging to stdout
-- Metrics: Health check endpoints can be utilized for monitoring → ‘/health’
+- Logging: Visible in `docker logs` → Flask default logging to stdout
+- Metrics: Health check endpoints can be utilized for monitoring → `/health`
 - Scaling: Stateless design allows requests to be independent (not relying on previous interactions) which promotes horizontal scaling as any server can handle any requests
 
 ### 5. Results & Evaluation
@@ -87,10 +87,10 @@ Wall-E, The Matrix, Interstellar, Blade Runner, The Terminator, The Maze Runner,
 
 **Validation Tests Performed:**
 **Run Tests:**
-- Install test dependencies with the following command → pip install pytest
-- Run all tests with the following command → pytests/ -v 
+- Install test dependencies with the following command → `pip install pytest`
+- Run all tests with the following command → `pytests/ -v`
 ![Running Tests](assets/SuccessfulTest.png)
-*Figure 6: Output when pytest/ -v is inputed*
+*Figure 6: Output when `pytest/ -v` is inputed*
 
 **Functional Tests:** 
 - All 10 movies return recommendations
@@ -104,8 +104,8 @@ Wall-E, The Matrix, Interstellar, Blade Runner, The Terminator, The Maze Runner,
 *Figure 8: Health endpoint displayed when "http://localhost:8080/health" is inputted in browser*
 
 **Docker Tests:** 
-- ‘docker build’ completes successfully 
-- ‘docker run’ starts app successfully 
+- `docker build` completes successfully 
+- `docker run` starts app successfully 
 - Container on port 8080 is successfully accessible 
 - Health check passes 
 
@@ -119,3 +119,6 @@ Wall-E, The Matrix, Interstellar, Blade Runner, The Terminator, The Maze Runner,
 - **Planned improvements:** Increasing the dataset to include 50+ more movies and 100+ more books would make the user input and recommendations less restrictive. We could replace the JSON files with MongoDB to support concurrent users and allow for more personalized elements (i.e. user accounts and storing history). 
 - **Refactors:** Internal changes that could be implemented include adding structured logging – for example, JSON logs would enhance monitoring. Additionally, switching from Flask development server to Gunicorn will make the project more production ready. 
 - **Stretch Features:** Things that might take longer to implement include integrating Goodreads, allowing users to add books to their “To Be Read” list on their Goodreads profile in addition to leaving ratings and reviews. The inclusion of a “Buy on Amazon” button or “Read on Kindle” for digital copies would not only make it easier and more attainable to purchase the recommended books, but provides comparable prices across retailers. 
+
+### 7. Link 
+- GitHub Repo: https://github.com/gsolomon321/dystopian-recommender
